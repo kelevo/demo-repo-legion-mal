@@ -12,6 +12,9 @@
 10. Reverse-Flash
 11. Deathstroke
 12. Black Manta
+13. Ra's al Ghul
+14. Penguin
+15. Scarecrow
 
 # Notas
 
