@@ -66,6 +66,8 @@ Infiltrar los servidores del Banco Mundial y transferir fondos a las cuentas cif
 - **Ruta de emergencia:** Magneto extrae al equipo levitando el vehículo de escape por encima del tráfico
 - **Punto de reunión:** Fortaleza Prohibida, 48 horas después de la operación. Coordenadas en los códigos de lanzamiento, NO en este archivo.
 
+- Tenemos que generar un plan extra para evitar que los heroes se den cuenta.
+
 ## Notas del Consejo
 
 - _"El virus debe pasar desapercibido mínimo 72 horas. Si JARVIS lo detecta antes, todo falla."_ — Brainiac
